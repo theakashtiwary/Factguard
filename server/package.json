@@ -1,0 +1,21 @@
+{
+  "name": "factguard-server",
+  "version": "1.0.0",
+  "description": "FactGuard backend: verifies AI answers against source documents with local NLI + embedding models",
+  "type": "module",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "warmup": "node src/verify/warmup.js"
+  },
+  "dependencies": {
+    "@xenova/transformers": "2.17.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
